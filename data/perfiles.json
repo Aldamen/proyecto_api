@@ -1,0 +1,10 @@
+{
+    "tanque": {
+        "min_hp": 100,
+        "min_defense": 100
+    },
+    "atacante_rapido": {
+        "min_attack": 100,
+        "min_speed": 100
+    }
+}
